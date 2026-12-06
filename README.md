@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-orbital.svg" width="100%" alt="ArDRaFi — Live AI Media Node Graph & Signal Pipeline" />
+  <img src="./assets/banner-pipeline.svg" width="100%" alt="ArDRaFi — Live AI Media Node Graph & Signal Pipeline" />
 </p>
 
 Builder from Bangladesh working on **AI media pipelines**, **ComfyUI tooling**, **native audio apps**, and **practical web/Linux utilities**. Most of my projects sit around generative image/video/audio workflows, fast local tools in Python and Rust, and focused fixes for everyday annoyances.
