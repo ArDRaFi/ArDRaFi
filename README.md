@@ -15,3 +15,9 @@ Builder from Bangladesh working on **AI media pipelines**, **ComfyUI tooling**, 
   <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=e6edf3" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=f59e0b" alt="Git" />
 </p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/footer-diffusion-denoise.svg" width="100%" alt="ArDRaFi — Live Diffusion Denoising Scanner" />
+</p>

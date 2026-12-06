@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 164" width="1280" height="164" role="img" aria-label="ArDRaFi — Dark Hardware Synth OP-1 Deck Footer">
+  <defs>
+    <linearGradient id="chassis" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0b0f15" />
+    </linearGradient>
+
+    <radialGradient id="knobGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#263140" />
+      <stop offset="100%" stop-color="#0f141c" />
+    </radialGradient>
+
+    <linearGradient id="rimHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0" />
+      <stop offset="22%" stop-color="#10b981" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="82%" stop-color="#f59e0b" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1279" height="163" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="164" fill="url(#chassis)" />
+
+    <!-- Machined corner hex-rivet details -->
+    <circle cx="12" cy="12" r="2.2" fill="#1e293b" stroke="#334155" stroke-width="0.7" />
+    <circle cx="1268" cy="12" r="2.2" fill="#1e293b" stroke="#334155" stroke-width="0.7" />
+    <circle cx="12" cy="152" r="2.2" fill="#1e293b" stroke="#334155" stroke-width="0.7" />
+    <circle cx="1268" cy="152" r="2.2" fill="#1e293b" stroke="#334155" stroke-width="0.7" />
+
+    <!-- MODULE 1: RECESSED OLED TAPE DECK (x=24..372, y=18..146) -->
+    <g>
+      <rect x="24" y="18" width="348" height="128" rx="9" fill="#06090f" stroke="#243040" stroke-width="1.2" />
+      <line x1="24" y1="42" x2="372" y2="42" stroke="#182230" stroke-width="1" />
+      <circle cx="39" cy="30" r="3" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="50" y="33.5" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">AUDE // TAPE-01</text>
+      <text x="358" y="33.5" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="9.5" letter-spacing="0.8">48kHz · RUST</text>
+
+      <!-- Spinning Left Tape Reel (cx=98, cy=88) -->
+      <g>
+        <circle cx="98" cy="88" r="29" fill="#0d141e" stroke="#1e293b" stroke-width="1.2" />
+        <circle cx="98" cy="88" r="23" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="3.5" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 98 88" to="360 98 88" dur="4.2s" repeatCount="indefinite" />
+          <line x1="98" y1="66" x2="98" y2="110" stroke="#6ee7b7" stroke-width="1.8" stroke-opacity="0.75" />
+          <line x1="79" y1="77" x2="117" y2="99" stroke="#6ee7b7" stroke-width="1.8" stroke-opacity="0.75" />
+          <line x1="79" y1="99" x2="117" y2="77" stroke="#6ee7b7" stroke-width="1.8" stroke-opacity="0.75" />
+        </g>
+        <circle cx="98" cy="88" r="7" fill="#06090f" stroke="#10b981" stroke-width="1.6" />
+      </g>
+
+      <!-- Spinning Right Tape Reel (cx=298, cy=88) -->
+      <g>
+        <circle cx="298" cy="88" r="29" fill="#0d141e" stroke="#1e293b" stroke-width="1.2" />
+        <circle cx="298" cy="88" r="20" fill="none" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="3.5" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 298 88" to="360 298 88" dur="3.6s" repeatCount="indefinite" />
+          <line x1="298" y1="66" x2="298" y2="110" stroke="#fcd34d" stroke-width="1.8" stroke-opacity="0.75" />
+          <line x1="279" y1="77" x2="317" y2="99" stroke="#fcd34d" stroke-width="1.8" stroke-opacity="0.75" />
+          <line x1="279" y1="99" x2="317" y2="77" stroke="#fcd34d" stroke-width="1.8" stroke-opacity="0.75" />
+        </g>
+        <circle cx="298" cy="88" r="7" fill="#06090f" stroke="#f59e0b" stroke-width="1.6" />
+      </g>
+
+      <!-- Moving Tape Ribbon across lower capstans -->
+      <line x1="98" y1="118" x2="298" y2="118" stroke="#334155" stroke-width="1.5" />
+      <line x1="98" y1="118" x2="298" y2="118" stroke="#10b981" stroke-width="1.5" stroke-dasharray="6 10" stroke-opacity="0.75">
+        <animate attributeName="stroke-dashoffset" from="16" to="0" dur="0.7s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Center Live OLED Oscilloscope -->
+      <rect x="150" y="58" width="94" height="48" rx="4" fill="#091018" stroke="#1e293b" stroke-width="0.9" />
+      <line x1="150" y1="84" x2="244" y2="84" stroke="#1e293b" stroke-width="0.7" stroke-dasharray="2 2" />
+      <path d="M158.0,84.0 L161.2,84.9 L164.5,87.1 L167.8,89.4 L171.0,90.1 L174.2,88.3 L177.5,84.0 L180.8,78.4 L184.0,73.5 L187.2,71.1 L190.5,72.3 L193.8,77.1 L197.0,84.0 L200.2,90.9 L203.5,95.7 L206.8,96.9 L210.0,94.5 L213.2,89.6 L216.5,84.0 L219.8,79.7 L223.0,77.9 L226.2,78.6 L229.5,80.9 L232.8,83.1 L236.0,84.0" fill="none" stroke="#10b981" stroke-width="1.6">
+        <animate attributeName="d" values="M158.0,84.0 L161.2,84.9 L164.5,87.1 L167.8,89.4 L171.0,90.1 L174.2,88.3 L177.5,84.0 L180.8,78.4 L184.0,73.5 L187.2,71.1 L190.5,72.3 L193.8,77.1 L197.0,84.0 L200.2,90.9 L203.5,95.7 L206.8,96.9 L210.0,94.5 L213.2,89.6 L216.5,84.0 L219.8,79.7 L223.0,77.9 L226.2,78.6 L229.5,80.9 L232.8,83.1 L236.0,84.0;M158.0,84.0 L161.2,85.6 L164.5,85.8 L167.8,84.0 L171.0,80.5 L174.2,76.6 L177.5,74.1 L180.8,74.4 L184.0,77.9 L187.2,84.0 L190.5,90.8 L193.8,96.0 L197.0,98.0 L200.2,96.0 L203.5,90.8 L206.8,84.0 L210.0,77.9 L213.2,74.4 L216.5,74.1 L219.8,76.6 L223.0,80.5 L226.2,84.0 L229.5,85.8 L232.8,85.6 L236.0,84.0;M158.0,84.0 L161.2,83.1 L164.5,80.9 L167.8,78.6 L171.0,77.9 L174.2,79.7 L177.5,84.0 L180.8,89.6 L184.0,94.5 L187.2,96.9 L190.5,95.7 L193.8,90.9 L197.0,84.0 L200.2,77.1 L203.5,72.3 L206.8,71.1 L210.0,73.5 L213.2,78.4 L216.5,84.0 L219.8,88.3 L223.0,90.1 L226.2,89.4 L229.5,87.1 L232.8,84.9 L236.0,84.0;M158.0,84.0 L161.2,82.4 L164.5,82.2 L167.8,84.0 L171.0,87.5 L174.2,91.4 L177.5,93.9 L180.8,93.6 L184.0,90.1 L187.2,84.0 L190.5,77.2 L193.8,72.0 L197.0,70.0 L200.2,72.0 L203.5,77.2 L206.8,84.0 L210.0,90.1 L213.2,93.6 L216.5,93.9 L219.8,91.4 L223.0,87.5 L226.2,84.0 L229.5,82.2 L232.8,82.4 L236.0,84.0;M158.0,84.0 L161.2,84.9 L164.5,87.1 L167.8,89.4 L171.0,90.1 L174.2,88.3 L177.5,84.0 L180.8,78.4 L184.0,73.5 L187.2,71.1 L190.5,72.3 L193.8,77.1 L197.0,84.0 L200.2,90.9 L203.5,95.7 L206.8,96.9 L210.0,94.5 L213.2,89.6 L216.5,84.0 L219.8,79.7 L223.0,77.9 L226.2,78.6 L229.5,80.9 L232.8,83.1 L236.0,84.0" dur="2.2s" repeatCount="indefinite" />
+      </path>
+      <text x="197" y="136" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8.5" letter-spacing="1.2">PLAYBACK ACTIVE</text>
+    </g>
+
+    <!-- MODULE 2: 4 AUTOMATED ROTARY ENCODERS (x=392..832) -->
+    <g>
+      <rect x="392" y="18" width="440" height="128" rx="9" fill="#0d121a" stroke="#1e293b" stroke-width="1" />
+      <!-- Encoder SEED -->
+      <g>
+        <line x1="432.7" y1="101.3" x2="429.8" y2="104.2" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="424.6" y1="88.2" x2="420.8" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="423.4" y1="72.8" x2="419.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="429.3" y1="58.6" x2="426.1" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="441.0" y1="48.6" x2="439.2" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="456.0" y1="45.0" x2="456.0" y2="41.0" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="471.0" y1="48.6" x2="472.8" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="482.7" y1="58.6" x2="485.9" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="488.6" y1="72.8" x2="492.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="487.4" y1="88.2" x2="491.2" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="479.3" y1="101.3" x2="482.2" y2="104.2" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.7" />
+        <circle cx="456" cy="78" r="28" fill="#161d26" stroke="#2d3748" stroke-width="1.4" />
+        <circle cx="456" cy="78" r="23" fill="url(#knobGrad)" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.3" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-52 456 78;68 456 78;-52 456 78" dur="6.4s" begin="0.0s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite" />
+          <line x1="456" y1="73" x2="456" y2="58" stroke="#10b981" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="456" cy="78" r="4" fill="#0d1117" stroke="#10b981" stroke-width="1.2" />
+        </g>
+        <text x="456" y="136" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">SEED</text>
+      </g>
+      <!-- Encoder CFG -->
+      <g>
+        <line x1="536.7" y1="101.3" x2="533.8" y2="104.2" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="528.6" y1="88.2" x2="524.8" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="527.4" y1="72.8" x2="523.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="533.3" y1="58.6" x2="530.1" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="545.0" y1="48.6" x2="543.2" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="560.0" y1="45.0" x2="560.0" y2="41.0" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="575.0" y1="48.6" x2="576.8" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="586.7" y1="58.6" x2="589.9" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="592.6" y1="72.8" x2="596.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="591.4" y1="88.2" x2="595.2" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="583.3" y1="101.3" x2="586.2" y2="104.2" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7" />
+        <circle cx="560" cy="78" r="28" fill="#161d26" stroke="#2d3748" stroke-width="1.4" />
+        <circle cx="560" cy="78" r="23" fill="url(#knobGrad)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.3" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="42 560 78;-60 560 78;42 560 78" dur="7.6s" begin="0.6s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite" />
+          <line x1="560" y1="73" x2="560" y2="58" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="560" cy="78" r="4" fill="#0d1117" stroke="#38bdf8" stroke-width="1.2" />
+        </g>
+        <text x="560" y="136" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">CFG</text>
+      </g>
+      <!-- Encoder GAIN -->
+      <g>
+        <line x1="640.7" y1="101.3" x2="637.8" y2="104.2" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="632.6" y1="88.2" x2="628.8" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="631.4" y1="72.8" x2="627.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="637.3" y1="58.6" x2="634.1" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="649.0" y1="48.6" x2="647.2" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="664.0" y1="45.0" x2="664.0" y2="41.0" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="679.0" y1="48.6" x2="680.8" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="690.7" y1="58.6" x2="693.9" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="696.6" y1="72.8" x2="700.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="695.4" y1="88.2" x2="699.2" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="687.3" y1="101.3" x2="690.2" y2="104.2" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.7" />
+        <circle cx="664" cy="78" r="28" fill="#161d26" stroke="#2d3748" stroke-width="1.4" />
+        <circle cx="664" cy="78" r="23" fill="url(#knobGrad)" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.3" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-30 664 78;72 664 78;-30 664 78" dur="5.8s" begin="1.1s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite" />
+          <line x1="664" y1="73" x2="664" y2="58" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="664" cy="78" r="4" fill="#0d1117" stroke="#f59e0b" stroke-width="1.2" />
+        </g>
+        <text x="664" y="136" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">GAIN</text>
+      </g>
+      <!-- Encoder MIX -->
+      <g>
+        <line x1="744.7" y1="101.3" x2="741.8" y2="104.2" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="736.6" y1="88.2" x2="732.8" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="735.4" y1="72.8" x2="731.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="741.3" y1="58.6" x2="738.1" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="753.0" y1="48.6" x2="751.2" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="768.0" y1="45.0" x2="768.0" y2="41.0" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="783.0" y1="48.6" x2="784.8" y2="45.0" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="794.7" y1="58.6" x2="797.9" y2="56.3" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="800.6" y1="72.8" x2="804.5" y2="72.2" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="799.4" y1="88.2" x2="803.2" y2="89.4" stroke="#475569" stroke-width="1.2" stroke-opacity="0.7" />
+        <line x1="791.3" y1="101.3" x2="794.2" y2="104.2" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity="0.7" />
+        <circle cx="768" cy="78" r="28" fill="#161d26" stroke="#2d3748" stroke-width="1.4" />
+        <circle cx="768" cy="78" r="23" fill="url(#knobGrad)" stroke="#cbd5e1" stroke-opacity="0.55" stroke-width="1.3" />
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="55 768 78;-48 768 78;55 768 78" dur="8.2s" begin="0.3s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite" />
+          <line x1="768" y1="73" x2="768" y2="58" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="768" cy="78" r="4" fill="#0d1117" stroke="#cbd5e1" stroke-width="1.2" />
+        </g>
+        <text x="768" y="136" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">MIX</text>
+      </g>
+    </g>
+
+    <!-- MODULE 3: 16-STEP CHASING LED SEQUENCER (x=848..1256) -->
+    <g>
+      <rect x="848" y="18" width="408" height="128" rx="9" fill="#0d121a" stroke="#1e293b" stroke-width="1" />
+      <polygon points="860,31 860,43 870,37" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="0.8s" repeatCount="indefinite" />
+      </polygon>
+      <text x="878" y="40.5" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1">SEQ // 120 BPM</text>
+      <text x="1244" y="40.5" text-anchor="end" fill="#fde68a" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" letter-spacing="0.8">Per aspera ad astra</text>
+
+      <!-- 16 tactile chasing step keys -->
+      <g>
+        <rect x="856" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="858" y="64" width="15" height="40" rx="3" fill="#f59e0b" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.00s" repeatCount="indefinite" />
+        </rect>
+        <rect x="860.5" y="68" width="10" height="3.5" rx="1.5" fill="#f59e0b" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="0.00s" repeatCount="indefinite" />
+        </rect>
+        <text x="865.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">01</text>
+      </g>
+      <g>
+        <rect x="880" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="882" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.20s" repeatCount="indefinite" />
+        </rect>
+        <rect x="884.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="0.20s" repeatCount="indefinite" />
+        </rect>
+        <text x="889.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">02</text>
+      </g>
+      <g>
+        <rect x="904" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="906" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.40s" repeatCount="indefinite" />
+        </rect>
+        <rect x="908.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="0.40s" repeatCount="indefinite" />
+        </rect>
+        <text x="913.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">03</text>
+      </g>
+      <g>
+        <rect x="928" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="930" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.60s" repeatCount="indefinite" />
+        </rect>
+        <rect x="932.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="0.60s" repeatCount="indefinite" />
+        </rect>
+        <text x="937.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">04</text>
+      </g>
+      <g>
+        <rect x="952" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="954" y="64" width="15" height="40" rx="3" fill="#f59e0b" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="0.80s" repeatCount="indefinite" />
+        </rect>
+        <rect x="956.5" y="68" width="10" height="3.5" rx="1.5" fill="#f59e0b" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="0.80s" repeatCount="indefinite" />
+        </rect>
+        <text x="961.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">05</text>
+      </g>
+      <g>
+        <rect x="976" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="978" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.00s" repeatCount="indefinite" />
+        </rect>
+        <rect x="980.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="1.00s" repeatCount="indefinite" />
+        </rect>
+        <text x="985.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">06</text>
+      </g>
+      <g>
+        <rect x="1000" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1002" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.20s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1004.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="1.20s" repeatCount="indefinite" />
+        </rect>
+        <text x="1009.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">07</text>
+      </g>
+      <g>
+        <rect x="1024" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1026" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.40s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1028.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="1.40s" repeatCount="indefinite" />
+        </rect>
+        <text x="1033.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">08</text>
+      </g>
+      <g>
+        <rect x="1048" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1050" y="64" width="15" height="40" rx="3" fill="#f59e0b" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.60s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1052.5" y="68" width="10" height="3.5" rx="1.5" fill="#f59e0b" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="1.60s" repeatCount="indefinite" />
+        </rect>
+        <text x="1057.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">09</text>
+      </g>
+      <g>
+        <rect x="1072" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1074" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="1.80s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1076.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="1.80s" repeatCount="indefinite" />
+        </rect>
+        <text x="1081.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">10</text>
+      </g>
+      <g>
+        <rect x="1096" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1098" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="2.00s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1100.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="2.00s" repeatCount="indefinite" />
+        </rect>
+        <text x="1105.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">11</text>
+      </g>
+      <g>
+        <rect x="1120" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1122" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="2.20s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1124.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="2.20s" repeatCount="indefinite" />
+        </rect>
+        <text x="1129.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">12</text>
+      </g>
+      <g>
+        <rect x="1144" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1146" y="64" width="15" height="40" rx="3" fill="#f59e0b" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="2.40s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1148.5" y="68" width="10" height="3.5" rx="1.5" fill="#f59e0b" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="2.40s" repeatCount="indefinite" />
+        </rect>
+        <text x="1153.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">13</text>
+      </g>
+      <g>
+        <rect x="1168" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1170" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="2.60s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1172.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="2.60s" repeatCount="indefinite" />
+        </rect>
+        <text x="1177.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">14</text>
+      </g>
+      <g>
+        <rect x="1192" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1194" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="2.80s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1196.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="2.80s" repeatCount="indefinite" />
+        </rect>
+        <text x="1201.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">15</text>
+      </g>
+      <g>
+        <rect x="1216" y="62" width="19" height="44" rx="4" fill="#141b24" stroke="#293444" stroke-width="1" />
+        <rect x="1218" y="64" width="15" height="40" rx="3" fill="#10b981" fill-opacity="0">
+          <animate attributeName="fill-opacity" values="0.28;0.04;0;0" keyTimes="0;0.1;0.2;1" dur="3.2s" begin="3.00s" repeatCount="indefinite" />
+        </rect>
+        <rect x="1220.5" y="68" width="10" height="3.5" rx="1.5" fill="#10b981" fill-opacity="0.18">
+          <animate attributeName="fill-opacity" values="1;0.18;0.18" keyTimes="0;0.12;1" dur="3.2s" begin="3.00s" repeatCount="indefinite" />
+        </rect>
+        <text x="1225.5" y="97" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8">16</text>
+      </g>
+
+      <!-- Bottom Stereo Peak Meter Strips -->
+      <text x="858" y="124" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8.5">L</text>
+      <rect x="870" y="117.5" width="372" height="5" rx="2.5" fill="#070b10" stroke="#1e293b" stroke-width="0.7" />
+      <rect x="871" y="118.2" width="180" height="3.6" rx="1.8" fill="#10b981">
+        <animate attributeName="width" values="120;320;180;345;140;280;120" dur="3.4s" repeatCount="indefinite" />
+      </rect>
+
+      <text x="858" y="136" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="8.5">R</text>
+      <rect x="870" y="129.5" width="372" height="5" rx="2.5" fill="#070b10" stroke="#1e293b" stroke-width="0.7" />
+      <rect x="871" y="130.2" width="160" height="3.6" rx="1.8" fill="#f59e0b" fill-opacity="0.9">
+        <animate attributeName="width" values="160;290;110;330;210;260;160" dur="3.1s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <line x1="36" y1="1" x2="1244" y2="1" stroke="url(#rimHighlight)" stroke-width="1.2" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="163" rx="14" ry="14" fill="none" stroke="#21262d" stroke-width="1" />
+</svg>

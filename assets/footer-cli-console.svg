@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 124" width="1280" height="124" role="img" aria-label="ArDRaFi — Minimal CLI &amp; Render Console Footer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e14" />
+      <stop offset="60%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#101820" />
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="65%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="rimHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
+      <stop offset="32%" stop-color="#10b981" stop-opacity="0.34" />
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1279" height="123" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="124" fill="url(#bg)" />
+
+    <!-- Top Terminal Window Chrome -->
+    <rect x="0" y="0" width="1280" height="32" fill="#131922" />
+    <line x1="0" y1="32" x2="1280" y2="32" stroke="#21262d" stroke-width="1" />
+
+    <!-- Subtle hardware dots -->
+    <circle cx="24" cy="16" r="4.2" fill="#334155" />
+    <circle cx="40" cy="16" r="4.2" fill="#f59e0b" fill-opacity="0.65" />
+    <circle cx="56" cy="16" r="4.2" fill="#10b981" fill-opacity="0.8" />
+
+    <text x="640" y="20" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="0.8">ardrafi@dhaka: ~/pipelines — fish</text>
+
+    <circle cx="1180" cy="16" r="3" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+    <text x="1252" y="20" text-anchor="end" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.1">LOCAL GPU</text>
+
+    <!-- Main CLI prompt line -->
+    <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="14">
+      <text x="28" y="68" fill="#10b981" font-weight="600">~/ardrafi</text>
+      <text x="114" y="68" fill="#f59e0b" font-weight="700">❯</text>
+      <text x="134" y="68" fill="#e6edf3">cargo build --release &amp;&amp; comfy run --pipeline local</text>
+      <!-- Blinking terminal block cursor -->
+      <rect x="566" y="54" width="8.5" height="17" rx="1.5" fill="#10b981">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.15s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Secondary build/status line -->
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+      <text x="28" y="98" fill="#34d399">✓</text>
+      <text x="44" y="98" fill="#94a3b8">ready</text>
+      <text x="94" y="98" fill="#475569">│</text>
+      <text x="112" y="98" fill="#6e7681">Per aspera ad astra · building fast local media tools from Dhaka</text>
+    </g>
+
+    <!-- Vertical subtle separator before right telemetry bay -->
+    <line x1="836" y1="44" x2="836" y2="110" stroke="#21262d" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Right Render Throughput & Stack Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="862" y="59" fill="#6e7681" font-size="10" letter-spacing="1.1">PIPELINE THROUGHPUT</text>
+      <text x="1252" y="59" text-anchor="end" fill="#34d399" font-size="10" letter-spacing="1">STREAMING</text>
+
+      <!-- Smooth animated throughput progress bar -->
+      <rect x="862" y="68" width="390" height="8" rx="4" fill="#080c12" stroke="#1e293b" stroke-width="1" />
+      <rect x="863" y="69" width="60" height="6" rx="3" fill="url(#barGrad)">
+        <animate attributeName="width" values="36;388;36" dur="5.8s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Clean runtime pills -->
+      <rect x="862" y="86" width="88" height="22" rx="5" fill="#10b981" fill-opacity="0.11" stroke="#10b981" stroke-opacity="0.38" stroke-width="0.9" />
+      <text x="906" y="100.5" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="600" letter-spacing="0.8">PYTHON</text>
+
+      <rect x="960" y="86" width="88" height="22" rx="5" fill="#f59e0b" fill-opacity="0.11" stroke="#f59e0b" stroke-opacity="0.38" stroke-width="0.9" />
+      <text x="1004" y="100.5" text-anchor="middle" fill="#fcd34d" font-size="10" font-weight="600" letter-spacing="0.8">RUST</text>
+
+      <rect x="1058" y="86" width="94" height="22" rx="5" fill="#38bdf8" fill-opacity="0.11" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="0.9" />
+      <text x="1105" y="100.5" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="600" letter-spacing="0.8">COMFYUI</text>
+
+      <rect x="1162" y="86" width="90" height="22" rx="5" fill="#1e293b" fill-opacity="0.55" stroke="#334155" stroke-width="0.9" />
+      <text x="1207" y="100.5" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="600" letter-spacing="0.8">LINUX</text>
+    </g>
+
+    <line x1="40" y1="1" x2="1240" y2="1" stroke="url(#rimHighlight)" stroke-width="1.1" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="123" rx="12" ry="12" fill="none" stroke="#21262d" stroke-width="1" />
+</svg>
